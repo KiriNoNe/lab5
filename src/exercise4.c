@@ -2,12 +2,12 @@
 #include <stdlib.h>
 
 int main(int argc, char** argv){
-    int nums[10];
-    int nums2[10];
+    double nums[10];
+    double nums2[10];
     for (int i = 0; i < 10; i++){
-        scanf("%d",&nums[i]);
+        scanf("%lf",&nums[i]);
     }
-    int X = atoi(argv[1]);
+    double X = atoi(argv[1]);
     int K = atoi(argv[2]);
 
     int j = 0;
@@ -23,9 +23,9 @@ int main(int argc, char** argv){
         }
         j++;
     }
-    
+
     for (int i = 0; i< 10; i++){
-        printf("%d ", nums2[i]);
+        printf("%f ", nums2[i]);
     }
     printf("\n");
     return 0;
