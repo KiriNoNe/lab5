@@ -10,6 +10,6 @@ int main(int argc, char** argv){
     for (int i = 0; i < 10; i++){
         suma += nums[i];
     }
-    printf("\n%.2f\n",(suma/10));
+    printf("\n%.3f\n",(suma/10));
     return 0;
 }
