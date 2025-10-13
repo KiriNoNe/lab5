@@ -17,7 +17,7 @@ int main(int argc, char** argv){
     }
 
     for (int i = 0; i< 10; i++){
-        printf("%.1f ", nums2[i]);
+        printf("%.3f ", nums2[i]);
     }
     return 0;
 }
