@@ -1,4 +1,4 @@
-\#include "../include/advanced_array_function.h"
+#include "../include/advanced_array_function.h"
 
 int max_subarray_sum(int* nums, int size) {
    int max_sum = nums[0];
